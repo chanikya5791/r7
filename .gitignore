@@ -1,6 +1,2 @@
-node_modules/
-dist/
-coverage/
-.env
-*.log
-reports/
+__pycache__/
+
